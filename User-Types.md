@@ -1,4 +1,4 @@
-Concom member
-Volunteer
-Administrator
-Attendee
+* Concom member
+* Volunteer
+* Administrator
+* Attendee
