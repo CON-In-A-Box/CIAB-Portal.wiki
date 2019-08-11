@@ -7,9 +7,18 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 * Registrant: A person who has paid us money for a membership or a voucher.
 
 * Badge: physical proof of membership
+* PCA Badge: a badge ranting full access only when accompanying a specific person for whom they are an assistant.
+(others may be defined)
+
 * Membership: 1-to-1 association of a Person planning to attend the convention
 * Voucher: a pre-paid, freely transferable right to a membership, not associated with any particular individual. Replaces "guest of" memberships. Vouchers are good only for a given year, but are good for a full membership regardless of whether they are executed during the same price-period they were purchased. E.g. a voucher bought at $75 is still valid if converted to a membership at the door.
 * Coupon: a discount code applicable to membership or voucher. May expire.
+
+(These are from memory and ranges may be wrong)
+* Child: 0-5
+* Youth: 5-12
+* Teen: 12-17
+* Adult: 18+
 
 # As a person wishing to register
 
@@ -20,6 +29,8 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 ## One person purchasing one or more vouchers for people as yet unknown
 
 ## One person wishing to yield his membership for transfer (converts it to a voucher)
+
+## One person wishing to register themselves and a PCA or other permitted attendant badge.
 
 # As a person with a voucher
 
