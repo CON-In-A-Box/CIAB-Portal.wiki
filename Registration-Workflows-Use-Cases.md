@@ -32,6 +32,8 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 ## One person wishing to register themselves and a PCA or other permitted attendant badge.
 
+## One person wishing to indicate they are also interested in volunteering.
+
 # As a person with a voucher
 
 ## One person holding one or more vouchers wishing to redeem them for membership(s)
