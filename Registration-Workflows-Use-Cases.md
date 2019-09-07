@@ -56,6 +56,8 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 ## Look up vouchers for anyone in order to redeem for membership (after which see above)
 
+## Take cash or credit at the door (Point of Sale).
+
 # As a user who is registration leadership
 
 ## Review and modify Black/Brown/Grey lists
