@@ -58,7 +58,13 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 ## Take cash or credit at the door (Point of Sale).
 
-# As a user who is registration leadership
+# As a user who is registration leadership or other designated muckymuck
+
+## Look up badge names/numbers to associate with the Person
+
+## Look up Parent information from Child information (and vice versa)
+
+## Obtain list of all Parent-child relationships
 
 ## Review and modify Black/Brown/Grey lists
 
