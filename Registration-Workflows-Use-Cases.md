@@ -10,6 +10,7 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 * PCA Membership: a membership ranting full access only when accompanying a specific person for whom they are an assistant. (others may be defined)
 * Voucher: a pre-paid, freely transferable right to a membership, not associated with any particular individual. Replaces "guest of" memberships. Vouchers are good only for a given year, but are good for a full membership regardless of whether they are executed during the same price-period they were purchased. E.g. a voucher bought at $75 is still valid if converted to a membership at the door. No registrant may purchase more than 5 vouchers.
 * Coupon: a discount code applicable to membership or voucher. May expire.
+* Scholarship fund: Fund that registrants can choose to donate to in any amount, which funds the Con's ability to bestow memeberships as part of a scholarship program.
 
 (These are from memory and ranges may be wrong)
 * Child: 0-5
