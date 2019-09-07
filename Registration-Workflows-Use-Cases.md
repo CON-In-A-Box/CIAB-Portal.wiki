@@ -6,7 +6,7 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 * Person: any conscious entity whether or not they are also users.
 * Registrant: A person who has paid us money for a membership or a voucher.
 * Badge: physical proof of membership
-* Membership: 1-to-1 association of a Person planning to attend the convention
+* Membership: 1-to-1 association of a Person planning to attend the convention with the right to do so and other defined membership rights and privileges
 * PCA Membership: a membership ranting full access only when accompanying a specific person for whom they are an assistant. (others may be defined)
 * Voucher: a pre-paid, freely transferable right to a membership, not associated with any particular individual. Replaces "guest of" memberships. Vouchers are good only for a given year, but are good for a full membership regardless of whether they are executed during the same price-period they were purchased. E.g. a voucher bought at $75 is still valid if converted to a membership at the door. No registrant may purchase more than 5 vouchers.
 * Coupon: a discount code applicable to membership or voucher. May expire.
