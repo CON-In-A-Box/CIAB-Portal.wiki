@@ -14,8 +14,8 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 (These are from memory and ranges may be wrong)
 * Child: 0-5
-* Youth: 5-12
-* Teen: 12-17
+* Youth: 6-12
+* Teen: 13-17
 * Adult: 18+
 
 # As a person wishing to register
