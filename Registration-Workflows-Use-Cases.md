@@ -4,7 +4,7 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 * User: A person with the ability to log in to the system
 * Person: any conscious entity whether or not they are also users.
-* Registrant: A person who has paid us money for a membership or a voucher.
+* Purchaser: A person who has paid us money for one or more memberships or a vouchers.
 * Badge: physical proof of membership
 * Membership: 1-to-1 association of a Person planning to attend the convention with the right to do so and other defined membership rights and privileges
 * PCA-Membership: a membership granting full access to convention activities only when accompanying a specific person for whom they are an assistant. Does not grant voting rights or other membership benefits. (other limited memberships may be defined)
