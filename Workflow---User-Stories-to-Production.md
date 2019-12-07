@@ -2,9 +2,16 @@ I'm DeNae. I describe my role in ConInABox as half Product Owner and half UX Des
 
 This is very much a work in process. 
 
-We currently have one Project. The board within this project shows the priority of all issues in progress and in the backlog. Please choose your next issue from the top of the backlog column. 
+We've recently implemented ZenHub within this repository. 
+* **New Issues** - any new issue/user story will appear here first. From here, issues should go to either the icebox or the backlog
+* **Icebox** - issues which we want to do, but that we aren't going to actively work yet. 
+* **Backlog** - issues which need to be worked and completed. This is sorted in priority order. Please begin work on the first issue that fits your skill set. From here, issues should move to In Progress. 
+* **In Progress** - once you have claimed an issue and begun work on it, move the issue to this column. 
+* **Review/QA** - when you are ready to have your pull request reviewed by another team member, please move the issue into this column. Ideally, please assign the issue and pull request to a specific team member for review. 
+* **Done** - once the issue is reviewed and is ready to be deployed, move the issue to this column. 
+* **Closed** - once the issue has been deployed to production, the issue should be moved to this column. 
 
-All user stories and bugs will be documented in Issues. We use a lot of labels to keep things clear. 
+All user stories and bugs will be documented in Issues. We are developing labels to keep things clear. 
 
 | Label | Description |
 |---|---|
