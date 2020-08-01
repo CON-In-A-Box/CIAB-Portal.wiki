@@ -26,51 +26,39 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 * One person wishing to yield his membership for transfer (converts it to a voucher)
 * One person wishing to register themselves and a PCA or other permitted attendant badge.
 * One person wishing to indicate they are also interested in volunteering.
-* As a person with a voucher
 
-## One person holding one or more vouchers wishing to redeem them for membership(s)
+# As a person with a voucher
 
-* As a person wishing to register for a dealer table
-* As any user of the system regardless of other roles
+* One person holding one or more vouchers wishing to redeem them for membership(s)
 
-## Look up own membership history
+# As a person wishing to register for a dealer table
 
-## Look up own purchased vouchers (redeemed or otherwise)
+# As any user of the system regardless of other roles
 
-## Change password
-
-## Change contact information
-
-## Opt in/out of mailings
+* Look up own membership history
+* Look up own purchased vouchers (redeemed or otherwise)
+* Change password
+* Change contact information
+* Opt in/out of mailings
 
 # As a user who is a registration worker
 
-## Look up membership for anyone in order to print and bestow badges
-
-## Look up vouchers for anyone in order to redeem for membership (after which see above)
-
-## Take cash or credit at the door (Point of Sale).
+* Look up membership for anyone in order to print and bestow badges
+* Look up vouchers for anyone in order to redeem for membership (after which see above)
+* Take cash or credit at the door (Point of Sale).
 
 # As a user who is registration leadership or other designated muckymuck
 
-## Look up badge names/numbers to associate with the Person
-
-## Look up Parent information from Child information (and vice versa)
-
-## Obtain list of all Parent-child relationships
-
-## Review and modify Black/Brown/Grey lists
-
-## Be notified of registration attempts by individuals on Black/Brown/Grey lists
-
-## Assign or revoke registration-worker roles to users
-
-## Manage CRM (e.g. contact info), including groups
-
-## Create coupons and/or discount codes that can be applied to memberships or vouchers.
+* Look up badge names/numbers to associate with the Person
+* Look up Parent information from Child information (and vice versa)
+* Obtain list of all Parent-child relationships
+* Review and modify Black/Brown/Grey lists
+* Be notified of registration attempts by individuals on Black/Brown/Grey lists
+* Assign or revoke registration-worker roles to users
+* Manage CRM (e.g. contact info), including groups
+* Create coupons and/or discount codes that can be applied to memberships or vouchers.
 
 # As a user who is dealers room leadership
 
-## Set prices for dealers tables
-
-## Directly enter, see, modify dealers table registrations
+* Set prices for dealers tables
+* Directly enter, see, modify dealers table registrations
