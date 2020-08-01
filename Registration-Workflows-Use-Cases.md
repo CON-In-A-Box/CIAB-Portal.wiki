@@ -22,22 +22,16 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 * One person registering a membership only for themselves
 * One person registering memberships for one or more other people, all of whom are known at the time of registration
-
-## One person purchasing one or more vouchers for people as yet unknown
-
-## One person wishing to yield his membership for transfer (converts it to a voucher)
-
-## One person wishing to register themselves and a PCA or other permitted attendant badge.
-
-## One person wishing to indicate they are also interested in volunteering.
-
-# As a person with a voucher
+* One person purchasing one or more vouchers for people as yet unknown
+* One person wishing to yield his membership for transfer (converts it to a voucher)
+* One person wishing to register themselves and a PCA or other permitted attendant badge.
+* One person wishing to indicate they are also interested in volunteering.
+* As a person with a voucher
 
 ## One person holding one or more vouchers wishing to redeem them for membership(s)
 
-# As a person wishing to register for a dealer table
-
-# As any user of the system regardless of other roles
+* As a person wishing to register for a dealer table
+* As any user of the system regardless of other roles
 
 ## Look up own membership history
 
