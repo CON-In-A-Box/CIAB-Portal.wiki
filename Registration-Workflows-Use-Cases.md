@@ -20,9 +20,8 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 # As a person wishing to register
 
-## One person registering a membership only for themselves
-
-## One person registering memberships for one or more other people, all of whom are known at the time of registration
+* One person registering a membership only for themselves
+* One person registering memberships for one or more other people, all of whom are known at the time of registration
 
 ## One person purchasing one or more vouchers for people as yet unknown
 
