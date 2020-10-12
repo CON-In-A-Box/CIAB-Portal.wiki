@@ -1,6 +1,5 @@
 ## Picking up badges 
 ### Single member who bought their own membership 
-
 1. Member needs to start check in process in the Portal 
 	* Member logs in (existing)
 	* Member access membership information
