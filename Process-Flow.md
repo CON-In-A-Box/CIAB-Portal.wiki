@@ -5,7 +5,8 @@
 	* Member logs in (existing)
 	* Member access membership information
 	* Portal shows the purchased membership associated with this account
-        *Portal provides a button to be pushed to start the check-in process 
+        * Portal provides a button to be pushed to start the check-in process 
+
 2. Portal trigger the printing of the badge 
 3. Portal produces a “boarding pass” for the member to show to Registration 
 4. Portal records check-in and records the badge printing 
