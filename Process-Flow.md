@@ -14,6 +14,6 @@
 7. Member can close the boarding pass screen to return to the home screen 
 8. Registration volunteer fetches the badge 
 9. Registration volunteer checks the ID of the member 
-10.Hand over the badge to the member 
-11.Registration worker ensures that attending member  marks check-in complete before handing over the badge
+10. Hand over the badge to the member 
+11. Registration worker ensures that attending member  marks check-in complete before handing over the badge
 Complete! 
