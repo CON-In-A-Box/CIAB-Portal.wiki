@@ -20,7 +20,7 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 # As a person wishing to register
 
-* 
+* Single member who bought their own membership
 * One person registering memberships for one or more other people, all of whom are known at the time of registration
 * One person purchasing one or more vouchers for people as yet unknown
 * One person wishing to yield his membership for transfer (converts it to a voucher)
