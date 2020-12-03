@@ -22,6 +22,7 @@ This page is a placeholder, for the moment, to keep track of workflow scenarios 
 
 * Single member who bought their own membership
 * One person registering memberships for one or more other people, all of whom are known at the time of registration
+* One person registering memberships for minors, all of whom are known at the time of registration
 * One person purchasing one or more vouchers for people as yet unknown
 * One person wishing to yield his membership for transfer (converts it to a voucher)
 * One person wishing to register themselves and a PCA or other permitted attendant badge.
